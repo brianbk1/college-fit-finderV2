@@ -28,3 +28,6 @@ yarn-error.log*
 *.swo
 *~
 ".env" 
+
+# Generated at build time by the feed script
+public/feed.xml

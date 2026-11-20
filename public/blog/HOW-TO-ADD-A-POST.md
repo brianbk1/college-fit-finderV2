@@ -24,6 +24,7 @@ Open your new file and replace the 6 spots marked `⟨REPLACE⟩`:
 - the kicker line (category · read time)
 - the `<h1>` headline
 - the article body between the `ARTICLE BODY START/END` comments
+- the publish date in `article:published_time` (YYYY-MM-DD). The blog feed at /feed uses it to sort posts.
 
 Then delete the big instructions comment at the very top.
 
